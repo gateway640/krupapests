@@ -6,6 +6,7 @@ import {
   BookOpen,
   Building2,
   Check,
+  ChevronDown,
   ClipboardCheck,
   FlaskConical,
   Home as HomeIcon,
@@ -81,9 +82,9 @@ export default function HomePage() {
             fill
             priority
             sizes="100vw"
-            className="object-cover object-center opacity-25"
+            className="object-cover object-[62%_center] lg:object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#061f18] via-[#08281f]/90 to-[#08281f]/70" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#061f18]/80 via-[#08281f]/45 to-[#08281f]/20" />
         </div>
 
         <div className="relative section-container grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,470px)] gap-10 lg:gap-12 items-start">
@@ -622,7 +623,7 @@ export default function HomePage() {
             <div className="mt-5 p-5 sm:px-6 rounded-[24px] bg-[#eef5f0] space-y-4">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <p className="text-xs font-bold uppercase tracking-wider text-[#56675f]">
-                  Active Cities, Towns &amp; Mandals ({SERVICE_LOCATIONS.length} Hubs Covered)
+                  Featured Cities &amp; Towns
                 </p>
                 <Link
                   href="/best-pesticides-in"
@@ -632,7 +633,7 @@ export default function HomePage() {
                 </Link>
               </div>
               <ul className="flex flex-wrap gap-2">
-                {SERVICE_LOCATIONS.slice(0, 18).map((loc) => (
+                {SERVICE_LOCATIONS.slice(0, 6).map((loc) => (
                   <li key={loc.slug}>
                     <Link
                       href={`/locations/${loc.slug}`}
@@ -651,15 +652,28 @@ export default function HomePage() {
                     </Link>
                   </li>
                 ))}
-                <li>
-                  <Link
-                    href="/locations"
-                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-[#1b6a50] bg-[#1b6a50] text-white text-sm font-bold hover:bg-[#0b3b2d] transition-colors"
-                  >
-                    +{SERVICE_LOCATIONS.length - 18} More Towns &amp; Villages →
-                  </Link>
-                </li>
               </ul>
+              <details className="group rounded-xl border border-[#dbe5df] bg-white">
+                <summary className="flex cursor-pointer list-none items-center justify-between px-4 py-3 text-sm font-extrabold text-[#1b6a50] marker:hidden">
+                  <span className="group-open:hidden">
+                    See all {SERVICE_LOCATIONS.length} locations by name
+                  </span>
+                  <span className="hidden group-open:inline">Hide location list</span>
+                  <ChevronDown className="h-4 w-4 transition-transform group-open:rotate-180" />
+                </summary>
+                <ul className="grid grid-cols-2 gap-2 border-t border-[#dbe5df] p-4 sm:grid-cols-3 lg:grid-cols-4">
+                  {SERVICE_LOCATIONS.map((loc) => (
+                    <li key={loc.slug}>
+                      <Link
+                        href={`/locations/${loc.slug}`}
+                        className="block rounded-lg px-2.5 py-2 text-sm font-semibold text-[#0b3b2d] hover:bg-[#eef5f0] hover:underline"
+                      >
+                        {loc.city}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </details>
             </div>
           </div>
 

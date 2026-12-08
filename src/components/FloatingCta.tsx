@@ -1,52 +1,26 @@
-"use client";
-
+import Link from "next/link";
 import { MessageCircle, Phone } from "lucide-react";
-import { SITE_CONFIG, buildWhatsAppUrl } from "@/data/site";
+import { SITE_CONFIG } from "@/data/site";
 
 export function FloatingCta() {
   return (
-    <>
-      {/* Desktop Floating Action Buttons */}
-      <div className="hidden md:flex fixed bottom-6 right-6 z-40 flex-col gap-3">
-        <a
-          href={buildWhatsAppUrl()}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Chat on WhatsApp with Krupa Pest Management"
-          className="inline-flex items-center gap-2 rounded-full bg-[#168a3e] hover:bg-[#0f6b33] px-4 py-3 text-sm font-bold text-white shadow-lg transition-transform hover:scale-105"
-        >
-          <MessageCircle className="w-5 h-5" />
-          WhatsApp
-        </a>
+    <div className="fixed inset-x-0 bottom-0 z-[60] border-t border-[#dbe5df] bg-white/95 p-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] shadow-[0_-8px_24px_-14px_rgba(6,31,24,0.35)] backdrop-blur-md md:hidden">
+      <div className="mx-auto grid max-w-lg grid-cols-2 gap-2">
         <a
           href={SITE_CONFIG.phoneHref}
-          aria-label="Call Krupa Pest Management"
-          className="inline-flex items-center gap-2 rounded-full bg-[#f5b800] hover:bg-[#d99f00] px-4 py-3 text-sm font-extrabold text-slate-950 shadow-lg transition-transform hover:scale-105"
+          className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-[#0b3b2d] px-3 text-sm font-bold text-white"
         >
-          <Phone className="w-5 h-5" />
-          {SITE_CONFIG.phoneDisplay}
+          <Phone className="h-4 w-4 text-[#f6d27a]" />
+          Call
         </a>
+        <Link
+          href="/#home-inquiry-form"
+          className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-[#e9ae22] px-3 text-sm font-extrabold text-[#061f18]"
+        >
+          <MessageCircle className="h-4 w-4" />
+          Send Enquiry
+        </Link>
       </div>
-
-      {/* Mobile Sticky Bottom Call & WhatsApp Bar */}
-      <div className="md:hidden fixed bottom-0 inset-x-0 z-40 grid grid-cols-2 border-t border-emerald-200 bg-white shadow-[0_-4px_20px_rgba(0,0,0,0.1)]">
-        <a
-          href={SITE_CONFIG.phoneHref}
-          className="flex items-center justify-center gap-2 py-3.5 bg-[#0f6b33] text-white text-sm font-extrabold"
-        >
-          <Phone className="w-4 h-4 text-[#f5b800]" />
-          Call {SITE_CONFIG.phoneDisplay}
-        </a>
-        <a
-          href={buildWhatsAppUrl()}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex items-center justify-center gap-2 py-3.5 bg-[#f5b800] text-slate-950 text-sm font-extrabold"
-        >
-          <MessageCircle className="w-4 h-4" />
-          WhatsApp
-        </a>
-      </div>
-    </>
+    </div>
   );
 }

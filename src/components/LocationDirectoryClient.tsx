@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Clock, FlaskConical, Search } from "lucide-react";
+import { ArrowRight, Clock, FlaskConical, MapPin, Search } from "lucide-react";
 import type { RegionGroup, ServiceLocation } from "@/data/locations";
 
 export function LocationDirectoryClient({
@@ -13,10 +13,12 @@ export function LocationDirectoryClient({
   regionGroups: RegionGroup[];
 }) {
   const [query, setQuery] = useState("");
+  const [activeRegion, setActiveRegion] = useState<RegionGroup | null>(null);
   const q = query.trim().toLowerCase();
 
-  const filtered = q
-    ? locations.filter((loc) =>
+  const filtered = locations.filter((loc) => {
+    const matchesQuery =
+      !q ||
         [
           loc.city,
           loc.district,
@@ -28,12 +30,91 @@ export function LocationDirectoryClient({
         ]
           .join(" ")
           .toLowerCase()
-          .includes(q)
-      )
-    : locations;
+          .includes(q);
+    return matchesQuery && (!activeRegion || loc.regionGroup === activeRegion);
+  });
 
   return (
     <div className="space-y-8">
+      <section
+        aria-labelledby="location-regions-heading"
+        className="rounded-[24px] border border-[#dbe5df] bg-[#eef5f0] p-5 sm:p-7"
+      >
+        <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#56675f]">
+              Towns and cities with local service
+            </p>
+            <h2
+              id="location-regions-heading"
+              className="mt-1 text-xl font-extrabold text-[#08281f] sm:text-2xl"
+            >
+              Browse service regions
+            </h2>
+          </div>
+          <p className="text-sm font-semibold text-[#56675f]">
+            {locations.length} locations across {regionGroups.length} regions
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+          <button
+            type="button"
+            aria-pressed={activeRegion === null}
+            onClick={() => setActiveRegion(null)}
+            className={`flex min-h-12 items-center justify-between gap-3 rounded-xl border bg-white px-4 py-3 text-left text-sm font-bold transition-colors ${
+              activeRegion === null
+                ? "border-[#1b6a50] text-[#0b3b2d] shadow-sm"
+                : "border-[#dbe5df] text-[#11241d] hover:border-[#1b6a50]"
+            }`}
+          >
+            <span className="flex items-center gap-2.5">
+              <MapPin className="h-4 w-4 text-[#1b6a50]" />
+              All regions
+            </span>
+            <span className="rounded-full bg-[#eef5f0] px-2 py-0.5 text-xs text-[#56675f]">
+              {locations.length}
+            </span>
+          </button>
+          {regionGroups.map((group, index) => {
+            const count = locations.filter((loc) => loc.regionGroup === group).length;
+            const selected = activeRegion === group;
+            const dotColors = [
+              "bg-[#c2410c]",
+              "bg-[#2563eb]",
+              "bg-[#0d9488]",
+              "bg-[#16a34a]",
+              "bg-[#d97706]",
+              "bg-[#7c3aed]",
+            ];
+            return (
+              <button
+                key={group}
+                type="button"
+                aria-pressed={selected}
+                onClick={() => setActiveRegion(selected ? null : group)}
+                className={`flex min-h-12 items-center justify-between gap-3 rounded-xl border bg-white px-4 py-3 text-left text-sm font-bold transition-colors ${
+                  selected
+                    ? "border-[#1b6a50] text-[#0b3b2d] shadow-sm"
+                    : "border-[#dbe5df] text-[#11241d] hover:border-[#1b6a50]"
+                }`}
+              >
+                <span className="flex min-w-0 items-center gap-2.5">
+                  <span
+                    aria-hidden="true"
+                    className={`h-3.5 w-3.5 shrink-0 rounded-full ring-2 ring-white ${dotColors[index % dotColors.length]}`}
+                  />
+                  <span className="truncate">{group}</span>
+                </span>
+                <span className="rounded-full bg-[#eef5f0] px-2 py-0.5 text-xs text-[#56675f]">
+                  {count}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      </section>
+
       <div className="max-w-xl">
         <label htmlFor="location-directory-search" className="sr-only">
           Search city, town, mandal, village or district
@@ -51,13 +132,18 @@ export function LocationDirectoryClient({
         </div>
       </div>
 
+      <p className="text-sm font-semibold text-[#56675f]" aria-live="polite">
+        Showing {filtered.length} of {locations.length} locations
+        {activeRegion ? ` in ${activeRegion}` : ""}.
+      </p>
+
       {filtered.length === 0 ? (
         <div className="rounded-[24px] border border-[#dbe5df] bg-[#eef5f0] p-8 text-center space-y-2">
           <p className="text-sm font-extrabold text-[#08281f]">
-            Looking for a specific small village or colony near &ldquo;{query}&rdquo;?
+            No locations match &ldquo;{query}&rdquo;.
           </p>
           <p className="text-xs text-[#56675f]">
-            Call 08639888638 — our Tirupati HQ and regional corridor teams service neighbouring villages and courier pesticides across Andhra Pradesh, Telangana &amp; India.
+            Try a different spelling, locality, or district, or select All regions.
           </p>
         </div>
       ) : (

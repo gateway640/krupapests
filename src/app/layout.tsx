@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { FloatingCta } from "@/components/FloatingCta";
 import { JsonLd } from "@/components/JsonLd";
 import { SITE_CONFIG } from "@/data/site";
 import { getOrganizationAndLocalBusinessSchema } from "@/lib/seo";
@@ -57,11 +58,12 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Urbanist:wght@600;700;800;900&display=swap"
         />
       </head>
-      <body className="min-h-screen flex flex-col bg-white text-[#11241d]">
+      <body className="min-h-screen flex flex-col bg-white text-[#11241d] pb-16 md:pb-0">
         <JsonLd data={getOrganizationAndLocalBusinessSchema()} />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <FloatingCta />
       </body>
     </html>
   );

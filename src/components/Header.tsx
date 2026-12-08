@@ -153,7 +153,7 @@ export function Header() {
         <div className="flex items-center gap-2 shrink-0">
           <a
             href={SITE_CONFIG.phoneHref}
-            className="inline-flex items-center gap-2.5 rounded-full py-1 px-1.5 sm:pr-3 bg-[#e9ae22] sm:bg-transparent text-[#061f18] sm:text-[#0b3b2d] hover:bg-[#eef5f0] transition-colors"
+            className="hidden sm:inline-flex items-center gap-2.5 rounded-full py-1 px-1.5 sm:pr-3 bg-[#e9ae22] sm:bg-transparent text-[#061f18] sm:text-[#0b3b2d] hover:bg-[#eef5f0] transition-colors"
             aria-label={`Call ${SITE_CONFIG.phoneDisplay}`}
           >
             <span className="w-9 h-9 rounded-full bg-[#e9ae22] text-[#061f18] flex items-center justify-center shrink-0">
