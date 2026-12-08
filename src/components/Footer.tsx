@@ -26,9 +26,6 @@ export function Footer() {
               ISO 9001:2015
             </span>
             <span className="rounded-full bg-white/10 border border-white/10 px-3 py-1">
-              NIPHM Aligned
-            </span>
-            <span className="rounded-full bg-white/10 border border-white/10 px-3 py-1">
               APCA (Estd. 2004)
             </span>
             <span className="rounded-full bg-white/10 border border-white/10 px-3 py-1">
@@ -45,7 +42,7 @@ export function Footer() {
             <div className="w-full max-w-[300px] rounded-2xl bg-white p-2.5">
               <Image
                 src="/images/krupa-logo.png"
-                alt="Krupa Pest Management — Sales, Service, Training"
+                alt="Krupa Pest Management — Pest Control and Pesticide Supply"
                 width={478}
                 height={158}
                 sizes="(max-width: 640px) 280px, 300px"
@@ -57,7 +54,7 @@ export function Footer() {
 
           <p className="text-sm text-white/70 leading-relaxed max-w-md">
             Your trusted partner for ISO 9001:2015 certified pest control services, genuine
-            public-health pesticides, and NIPHM-aligned pest management training since 2015.
+            public-health pesticides since 2015.
           </p>
 
           <div className="space-y-2.5 text-sm text-white/80">
@@ -102,9 +99,9 @@ export function Footer() {
           </ul>
         </nav>
 
-        <nav aria-label="Footer Pesticides and Training">
+        <nav aria-label="Footer Pesticides">
           <h2 className="text-xs font-bold uppercase tracking-[0.14em] text-[#e9ae22] mb-4">
-            Pesticides &amp; Training
+            Pesticides
           </h2>
           <ul className="space-y-2 text-sm">
             <li>
@@ -135,11 +132,6 @@ export function Footer() {
             <li className="pt-1">
               <Link href="/best-pesticides-in" className="font-semibold text-[#f6d27a] hover:underline">
                 Best Pesticides by City &amp; Village
-              </Link>
-            </li>
-            <li className="pt-1">
-              <Link href="/training" className="font-semibold text-[#f6d27a] hover:underline">
-                NIPHM-Aligned Training
               </Link>
             </li>
             <li>
@@ -183,11 +175,6 @@ export function Footer() {
             <li className="pt-2">
               <Link href="/about" className="hover:text-[#f6d27a]">
                 About Chairman K. Veda
-              </Link>
-            </li>
-            <li>
-              <Link href="/pricing" className="hover:text-[#f6d27a]">
-                Price Fixed First Policy
               </Link>
             </li>
             <li>

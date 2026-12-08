@@ -46,7 +46,7 @@ export const PEST_SERVICES: PestService[] = [
     featuredInBanner: true,
     metaTitle: "Termite Control Services (Pre & Post Construction) | Krupa Pest Management",
     metaDescription:
-      "ISO 9001:2015 certified anti-termite treatment using drill-fill-seal & soil barrier termiticides (Imidacloprid, Fipronil). Up to 10-year warranty. Call 08639888638.",
+      "Ask about pre-construction and post-construction termite inspection and treatment in your area. The written quote specifies treatment scope, product label directions, any warranty offered, and its exclusions. Call 08639888638.",
     keywords: [
       "termite control services",
       "anti termite treatment",
@@ -55,15 +55,15 @@ export const PEST_SERVICES: PestService[] = [
       "termite pest control Tirupati Hyderabad",
       "best termiticide treatment",
     ],
-    heroHeadline: "Permanent Anti-Termite Protection for Homes & New Construction",
+    heroHeadline: "Pre- and Post-Construction Termite Inspection & Treatment",
     shortDesc:
       "Scientific drill-fill-seal post-construction and IS 6313-compliant pre-construction soil barrier treatments with non-repellent termiticides.",
     fullOverview:
       "Subterranean termites silently hollow out wooden doors, wardrobes, modular kitchens, and structural beams long before mud tubes appear. Krupa Pest Management deploys non-repellent termiticide barriers using Imidacloprid 30.5% SC and Fipronil formulations so foraging termites carry the active ingredient back to eliminate the entire underground colony—not merely scatter it.",
-    startingPrice: "₹1,499 onwards",
-    warranty: "5 to 10 Years Service Warranty",
+    startingPrice: "Indicative price from ₹1,499",
+    warranty: "Any warranty and exclusions are stated in the written quote",
     treatmentDuration: "2 to 5 Hours",
-    safetyNote: "Low-odour, wall-sealed, safe for homes once dry (2–3 hours).",
+    safetyNote: "Use and re-entry depend on the exact product label, application, ventilation, and site conditions. Follow the technician's written precautions.",
     methods: [
       "IS 6313-2 Pre-Construction Soil, Foundation & Plinth Barrier Treatment",
       "Precision Drill-Fill-Seal Perimeter Injection (45-degree wall-floor junction)",
@@ -108,7 +108,7 @@ export const PEST_SERVICES: PestService[] = [
       {
         question: "How long does post-construction anti-termite treatment last?",
         answer:
-          "With proper drill-fill-seal application using non-repellent Imidacloprid or Fipronil termiticides, protection typically lasts 5 to 10 years depending on the selected package and soil moisture conditions.",
+          "There is no single duration that applies to every property or treatment. Ask for the proposed scope, any warranty offered, its duration, and exclusions in writing before accepting the quote.",
       },
       {
         question: "Will drilling damage my marble, granite, or vitrified tiles?",
@@ -142,8 +142,8 @@ export const PEST_SERVICES: PestService[] = [
       "Multi-tier rat, mouse, and bandicoot management combining locked tamper-proof bait stations, non-toxic glue boards, and structural exclusion.",
     fullOverview:
       "Rodents contaminate food, chew through electrical wiring causing fire hazards, and spread leptospirosis and salmonella. Our rodent control program goes beyond single traps—we map runway trails, seal structural gaps, install tamper-resistant Bromadiolone bait stations outdoors, and use safe mechanical/sticky capture indoors so rats do not die inside false ceilings.",
-    startingPrice: "₹999 onwards",
-    warranty: "30 to 90 Days / Annual AMC",
+    startingPrice: "Indicative price from ₹999",
+    warranty: "Any follow-up plan or warranty is stated in the written quote",
     treatmentDuration: "1 to 2 Hours",
     safetyNote: "Locked tamper-proof stations keep baits inaccessible to children and pets.",
     methods: [
@@ -204,11 +204,11 @@ export const PEST_SERVICES: PestService[] = [
     imageAlt: "Technician applying odourless cockroach gel bait dots inside modern Indian kitchen cabinet hinge",
     name: "Cockroach Control (Odourless Gel)",
     shortTitle: "Cockroach",
-    badge: "Same-Day Kitchen Safe",
+    badge: "Targeted Gel Treatment",
     featuredInBanner: true,
     metaTitle: "Cockroach Pest Control | Odourless Kitchen Gel Treatment | Krupa Pest Management",
     metaDescription:
-      "Fast, 100% odourless cockroach gel baiting and crevice treatment. No need to empty kitchen cabinets or vacate home. Same-day kitchen use. Call 08639888638.",
+      "Targeted cockroach gel baiting and crevice treatment. Preparation, ventilation, and re-entry depend on the exact product label and written technician instructions. Call 08639888638.",
     keywords: [
       "cockroach pest control",
       "odourless cockroach gel treatment",
@@ -221,8 +221,8 @@ export const PEST_SERVICES: PestService[] = [
       "Zero-smell micro-dot gel baiting plus targeted drain & crevice barrier that eliminates German and American cockroaches at the nest.",
     fullOverview:
       "Ordinary aerosol sprays only kill visible roaches while driving German cockroaches deeper into hinges, refrigerator compressors, and microwave circuits. Krupa Pest Management applies precision micro-drops of professional Fipronil/Imidacloprid gel inside cabinet hinges and cracks, paired with odourless residual treatment along drains and utility shafts for complete domino-effect colony knockdown.",
-    startingPrice: "₹799 onwards",
-    warranty: "3 Months to 1 Year AMC",
+    startingPrice: "Indicative price from ₹799",
+    warranty: "Any follow-up plan or warranty is stated in the written quote",
     treatmentDuration: "45 to 90 Minutes",
     safetyNote: "100% odourless gel — no need to empty utensils or leave your home.",
     methods: [
@@ -301,8 +301,8 @@ export const PEST_SERVICES: PestService[] = [
       "Deep crevice residual misting and thermal/steam-assisted treatment engineered to eliminate adult bed bugs and hidden eggs.",
     fullOverview:
       "Bed bugs hide inside mattress seams, cot joints, electrical switchboards, curtain pleats, and sofa upholstery—and their eggs are resistant to single-visit sprays. Krupa Pest Management uses a mandatory two-stage protocol spaced 12–15 days apart so both active adults and newly hatched nymphs are completely eradicated.",
-    startingPrice: "₹1,299 onwards",
-    warranty: "45 to 90 Days Service Guarantee",
+    startingPrice: "Indicative price from ₹1,299",
+    warranty: "Any follow-up plan or warranty is stated in the written quote",
     treatmentDuration: "90 Minutes per Visit (2 Visits)",
     safetyNote: "Requires 3–4 hours airing out after treatment; mattresses dry safely.",
     methods: [
@@ -381,8 +381,8 @@ export const PEST_SERVICES: PestService[] = [
       "Integrated fly baiting, UV glue-board light traps, residual resting-surface treatment, and organic waste larviciding.",
     fullOverview:
       "House flies transmit over 60 pathogens including typhoid, cholera, and dysentery by moving directly between waste bins and exposed food. Our fly management program targets both adult resting zones and maggot breeding sites using targeted baits, food-safe UV traps, and residual barriers.",
-    startingPrice: "₹999 onwards",
-    warranty: "Monthly / Quarterly AMC Available",
+    startingPrice: "Indicative price from ₹999",
+    warranty: "Any follow-up plan or warranty is stated in the written quote",
     treatmentDuration: "60 Minutes",
     safetyNote: "Food-zone safe UV traps and perimeter baits prevent airborne food contamination.",
     methods: [
@@ -452,8 +452,8 @@ export const PEST_SERVICES: PestService[] = [
       "3-step mosquito defense combining safe indoor Cold ULV misting, outdoor thermal fogging, and eco-friendly drain larvicides.",
     fullOverview:
       "Fogging alone only knocks down flying adult mosquitoes for a few hours while thousands of larvae hatch from stagnant sumps, planter trays, and open drains. Krupa Pest Management attacks the complete mosquito lifecycle: Bti/Temephos larviciding in water sources, indoor wall resting-zone sprays, and ULV/thermal fogging for gardens and gated communities.",
-    startingPrice: "₹999 onwards",
-    warranty: "Single Service or Monthly Community Plans",
+    startingPrice: "Indicative price from ₹999",
+    warranty: "Any follow-up plan or warranty is stated in the written quote",
     treatmentDuration: "45 to 90 Minutes",
     safetyNote: "Cold ULV indoor mist leaves zero oily residue; diesel-free water-based fogging available.",
     methods: [
@@ -464,7 +464,7 @@ export const PEST_SERVICES: PestService[] = [
     ],
     chemicalFormulations: [
       "Bacillus thuringiensis israelensis (Bti) Bio-Larvicide",
-      "Temephos 50% EC Larvicide (WHO-Approved for Non-Potable Drains)",
+      "Temephos 50% EC larvicide, only where the specific registered product label permits the intended use",
       "Cyphenothrin 5% EC / Deltamethrin 1.25% ULV (Adulticide)",
       "Natural Pyrethrum & Botanical Essential-Oil Fogging Option",
     ],
@@ -496,7 +496,7 @@ export const PEST_SERVICES: PestService[] = [
       {
         question: "What is the difference between Cold ULV fogging and Thermal fogging?",
         answer:
-          "Cold ULV creates ultra-fine water-based droplets safe for indoor rooms, offices, and hospitals without smoke, whereas thermal fogging produces a dense outdoor mist ideal for gardens, drains, and large apartment perimeters.",
+          "Cold ULV and thermal fogging use different equipment and application conditions. Whether a product may be used indoors or outdoors depends on its registered label and site-specific precautions; follow the stated ventilation and re-entry directions.",
       },
     ],
   },
@@ -524,8 +524,8 @@ export const PEST_SERVICES: PestService[] = [
       "Scheduled monthly, bi-monthly, and quarterly IPM programs with digital service logs, MSDS sheets, and audit compliance for businesses.",
     fullOverview:
       "Commercial facilities cannot afford pest sightings, regulatory penalties, or failed hygiene audits. Krupashield Pest Management (OPC) Private Limited delivers customized Integrated Pest Management (IPM) AMCs with dedicated account technicians, after-hours scheduling, bait-station maps, and full ISO/FSSAI/HACCP documentation.",
-    startingPrice: "Custom AMC (Free Site Audit)",
-    warranty: "12-Month SLA & Priority 4-Hour Callback",
+    startingPrice: "Custom written quote",
+    warranty: "Visit schedule, response terms, and exclusions are stated in the AMC",
     treatmentDuration: "Scheduled Off-Peak Hours",
     safetyNote: "Full MSDS & CIB&RC chemical compliance documentation supplied for every site.",
     methods: [
@@ -535,7 +535,7 @@ export const PEST_SERVICES: PestService[] = [
       "Emergency Same-Day Corrective Dispatch Under SLA",
     ],
     chemicalFormulations: [
-      "WHO-WHOPES & CIB&RC Approved Commercial IPM Formulations",
+      "Products selected for the site only after confirming the product label and intended use",
       "Food-Safe Gel Baits & Non-Toxic Monitoring Traps",
     ],
     idealFor: [
@@ -594,10 +594,10 @@ export const PEST_SERVICES: PestService[] = [
       "Complete protection against ants, silverfish, spiders, ticks, carpet beetles, and surface microbes—ideal for move-ins and seasonal upkeep.",
     fullOverview:
       "Moving into a newly painted flat or refreshing your family home? Our 360-degree General Pest & Sanitization package clears crawling pests (ants, silverfish, spiders, centipedes) while optionally disinfecting high-touch surfaces with hospital-grade quaternary ammonium ULV mist.",
-    startingPrice: "₹899 onwards",
-    warranty: "3 to 6 Months Protection",
+    startingPrice: "Indicative price from ₹899",
+    warranty: "Any follow-up plan or warranty is stated in the written quote",
     treatmentDuration: "60 Minutes",
-    safetyNote: "Non-corrosive, child-safe formulations that leave zero harsh residue.",
+    safetyNote: "No treatment is universally risk-free. Follow the exact product label, required precautions, ventilation, and re-entry instructions provided for the site.",
     methods: [
       "Ant Gel Baiting & Outdoor Perimeter Trail Blocking",
       "Skirting, Wardrobe & Bookcase Silverfish / Spider Spray",

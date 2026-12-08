@@ -6,19 +6,17 @@ import {
   ArrowLeft,
   ArrowRight,
   CheckCircle2,
-  MessageCircle,
-  Phone,
   Sparkles,
   Star,
 } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
 import { PestIcon } from "@/components/PestIcon";
-import { SITE_CONFIG, buildWhatsAppUrl } from "@/data/site";
+import { SITE_CONFIG } from "@/data/site";
 import type { PestIconKey } from "@/data/services";
 
 export function selectProblemAndScroll(problemKeyword: string) {
   window.dispatchEvent(new CustomEvent("krupa:select-problem", { detail: problemKeyword }));
-  const el = document.getElementById("quote-form");
+  const el = document.getElementById("home-inquiry-form");
   if (el) {
     el.scrollIntoView({ behavior: "smooth", block: "center" });
   }
@@ -184,20 +182,6 @@ const PRICE_TABS = {
       problemKey: "Buy Pesticides",
       href: "/pesticides/sprayers-fogging-equipment",
     },
-    {
-      title: "NIPHM-Aligned IPM Training",
-      subtitle: "Hands-on technical & PCO operator courses",
-      price: "Next Batch",
-      unit: "Tirupati & On-Site",
-      popular: false,
-      points: [
-        "Pest identification & termite engineering",
-        "Accurate ppm dilution & sprayer calibration",
-        "Corporate housekeeping & facility workshops",
-      ],
-      problemKey: "IPM Training",
-      href: "/training",
-    },
   ],
 };
 
@@ -212,7 +196,7 @@ export function InteractivePricingSection() {
           <div>
             <span className="eyebrow-bar">Transparent Pricing</span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-[#08281f] mt-2">
-              Pest Control, Pesticides &amp; Training Plans
+              Pest Control &amp; Pesticide Supply
             </h2>
             <p className="text-[#56675f] mt-2 text-base max-w-2xl">
               Clear starting benchmarks before we inspect. Exact fixed price confirmed in writing
@@ -225,7 +209,7 @@ export function InteractivePricingSection() {
               [
                 { id: "residential", label: "Residential" },
                 { id: "commercial", label: "Commercial AMC" },
-                { id: "sales", label: "Pesticides & Training" },
+                { id: "sales", label: "Pesticides" },
               ] as const
             ).map((t) => (
               <button
@@ -389,26 +373,11 @@ export function SpotSignsSection() {
           ))}
         </div>
 
-        {/* Reference-Style Dashed Border Callout Box */}
         <div className="mt-8 p-6 sm:px-8 rounded-[24px] bg-white border border-dashed border-[#1b6a50] flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <p className="text-sm sm:text-base text-[#56675f]">
-            <b className="text-[#08281f]">Not sure which pest or pesticide you need?</b> Send a quick
-            photo on WhatsApp or call <b className="text-[#08281f]">{SITE_CONFIG.phoneDisplay}</b>{" "}
-            for instant guidance.
+            <b className="text-[#08281f]">Not sure which service you need?</b> Choose the closest
+            match in the enquiry form and include any details when your message opens.
           </p>
-          <div className="flex flex-wrap gap-2.5 shrink-0">
-            <a
-              href={buildWhatsAppUrl("Hello Krupa Pest Management, I want to share a photo of a pest sign.")}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-pill btn-pill-wa text-sm"
-            >
-              <MessageCircle className="w-4 h-4" /> Send Photo on WhatsApp
-            </a>
-            <a href={SITE_CONFIG.phoneHref} className="btn-pill btn-pill-outline text-sm">
-              <Phone className="w-4 h-4" /> Call {SITE_CONFIG.phoneDisplay}
-            </a>
-          </div>
         </div>
       </div>
     </section>

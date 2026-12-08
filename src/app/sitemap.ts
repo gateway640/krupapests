@@ -17,10 +17,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.92,
     },
-    { url: absoluteUrl("/training"), changeFrequency: "monthly", priority: 0.85 },
     { url: absoluteUrl("/locations"), changeFrequency: "weekly", priority: 0.9 },
     { url: absoluteUrl("/guides"), changeFrequency: "weekly", priority: 0.9 },
-    { url: absoluteUrl("/pricing"), changeFrequency: "monthly", priority: 0.8 },
     { url: absoluteUrl("/about"), changeFrequency: "monthly", priority: 0.75 },
     { url: absoluteUrl("/contact"), changeFrequency: "monthly", priority: 0.8 },
     {

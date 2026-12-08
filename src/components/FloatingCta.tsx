@@ -16,7 +16,7 @@ export function FloatingCta() {
           className="inline-flex items-center gap-2 rounded-full bg-[#168a3e] hover:bg-[#0f6b33] px-4 py-3 text-sm font-bold text-white shadow-lg transition-transform hover:scale-105"
         >
           <MessageCircle className="w-5 h-5" />
-          WhatsApp Quote
+          WhatsApp
         </a>
         <a
           href={SITE_CONFIG.phoneHref}
@@ -44,7 +44,7 @@ export function FloatingCta() {
           className="flex items-center justify-center gap-2 py-3.5 bg-[#f5b800] text-slate-950 text-sm font-extrabold"
         >
           <MessageCircle className="w-4 h-4" />
-          WhatsApp Quote
+          WhatsApp
         </a>
       </div>
     </>

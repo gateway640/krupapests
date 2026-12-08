@@ -8,7 +8,6 @@ import { SITE_CONFIG } from "@/data/site";
 import { SERVICE_LOCATIONS } from "@/data/locations";
 
 const NAV_LINKS = [
-  { href: "/#pricing", label: "Pricing" },
   { href: "/#how", label: "How it works" },
   { href: "/#promise", label: "Our promise" },
   { href: "/#locations", label: "Locations" },
@@ -24,8 +23,6 @@ const SERVICE_LINKS = [
   { href: "/services/rodent-control", label: "Rat & Rodent Control" },
   { href: "/services/commercial-amc", label: "Commercial Pest Control & AMC" },
   { href: "/industries/builders-and-new-construction", label: "Anti-Termite for Construction" },
-  { href: "/services/mosquito-control", label: "Mosquito Control" },
-  { href: "/services/house-fly-control", label: "House Fly Control" },
   { href: "/services", label: "All services", allServices: true },
 ];
 
@@ -84,15 +81,8 @@ export function Header() {
             </span>
           </div>
           <span className="hidden lg:inline text-white/70 whitespace-nowrap">
-            ISO 9001:2015 • NIPHM • APCA (Estd. 2004) • BNI®
+            ISO 9001:2015 • APCA (Estd. 2004) • BNI®
           </span>
-          <a
-            href={SITE_CONFIG.phoneHref}
-            className="inline-flex items-center gap-1.5 font-semibold text-[#f6d27a] hover:text-white shrink-0"
-          >
-            <Phone className="w-3.5 h-3.5" />
-            {SITE_CONFIG.phoneDisplay}
-          </a>
         </div>
       </div>
 
@@ -106,7 +96,7 @@ export function Header() {
           >
             <Image
               src="/images/krupa-logo.png"
-              alt="Krupa Pest Management — Sales, Service, Training"
+              alt="Krupa Pest Management — Pest Control and Pesticide Supply"
               width={478}
               height={158}
               priority
@@ -176,10 +166,6 @@ export function Header() {
               </b>
             </span>
           </a>
-
-          <Link href="/#quote-form" className="header-quote-cta btn-pill btn-pill-dark text-sm">
-            Get Quote
-          </Link>
 
           {/* Location selector follows the quote action, as requested. */}
           <div className="relative hidden sm:block" ref={locRef}>
@@ -309,13 +295,6 @@ export function Header() {
               <Phone className="w-4 h-4" />
               Call {SITE_CONFIG.phoneDisplay}
             </a>
-            <Link
-              href="/#quote-form"
-              onClick={() => setMobileOpen(false)}
-              className="btn-pill btn-pill-dark flex-1 text-sm"
-            >
-              Get Quote
-            </Link>
           </div>
           <Link
             href="/locations"

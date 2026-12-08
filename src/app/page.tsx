@@ -8,31 +8,27 @@ import {
   Check,
   ClipboardCheck,
   FlaskConical,
-  GraduationCap,
   Home as HomeIcon,
   Hospital,
   Hotel,
   MapPin,
-  MessageCircle,
-  Phone,
   School,
   ShieldCheck,
   Store,
   Utensils,
   Warehouse,
 } from "lucide-react";
-import { QuoteForm } from "@/components/QuoteForm";
 import { PestIcon } from "@/components/PestIcon";
+import { HomeInquiryForm } from "@/components/HomeInquiryForm";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { JsonLd } from "@/components/JsonLd";
 import { Reveal } from "@/components/Reveal";
 import {
   AnimatedStatsBar,
-  InteractivePricingSection,
   ReviewsCarouselSection,
   SpotSignsSection,
 } from "@/components/HomeInteractiveBlocks";
-import { SITE_CONFIG, buildWhatsAppUrl } from "@/data/site";
+import { SITE_CONFIG } from "@/data/site";
 import { PEST_SERVICES } from "@/data/services";
 import { PESTICIDE_CATEGORIES } from "@/data/pesticides";
 import { PESTICIDE_MOLECULES } from "@/data/molecules";
@@ -43,9 +39,9 @@ import { buildMetadata, getFaqSchema } from "@/lib/seo";
 
 export const metadata = buildMetadata({
   title:
-    "Krupa Pest Management | Pest Control Services, Pesticides Sales & Training Since 2015",
+    "Krupa Pest Management | Pest Control Services & Pesticide Sales Since 2015",
   description:
-    "Your Trusted Partner for Pest Control. ISO 9001:2015 certified termite, cockroach, rodent, bed bug, house fly & mosquito services, genuine pesticides sales & NIPHM-aligned training. Price fixed first. Call 08639888638.",
+    "Your trusted partner for pest control services and pesticide supply. Enquire about termite, cockroach, rodent, bed bug, house fly and mosquito treatments. Call 08639888638.",
   path: "/",
   keywords: [
     "Krupa Pest Management",
@@ -56,7 +52,6 @@ export const metadata = buildMetadata({
     "odourless cockroach gel",
     "bed bugs treatment",
     "mosquito control",
-    "pest control training India",
   ],
 });
 
@@ -96,11 +91,11 @@ export default function HomePage() {
           <div className="space-y-5 pt-1">
             <div className="inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/15 px-3.5 py-1.5 text-[13px] font-semibold text-white">
               <span className="live-dot" aria-hidden="true" />
-              <span>ISO 9001:2015 • NIPHM • APCA • BNI® • Since 2015</span>
+              <span>ISO 9001:2015 • APCA • BNI® • Since 2015</span>
             </div>
 
             <h1 className="text-[36px] sm:text-[46px] lg:text-[54px] font-extrabold leading-[1.06] tracking-[-0.025em] text-white">
-              Pest Control, Pesticides &amp; Training{" "}
+              Pest Control &amp; Pesticide Supply{" "}
               <span className="text-[#e9ae22]">That Protects What Matters</span>
             </h1>
 
@@ -108,16 +103,16 @@ export default function HomePage() {
               <strong className="text-white">{SITE_CONFIG.legalName}</strong> delivers{" "}
               <strong className="text-white">{SITE_CONFIG.taglineHero}</strong> across homes,
               villas, restaurants, hospitals &amp; industries—uniting{" "}
-              <strong className="text-white">Sales • Service • Training</strong>.
+              <strong className="text-white">Sales • Service</strong>.
             </p>
 
             {/* 4 Gold-Circle Check Bullets */}
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-lg pt-1">
               {[
-                "11+ years experience (Since 2015)",
-                "Price confirmed before work starts",
-                "Odourless gel — same-day kitchen use",
-                "Genuine WHO / CIB&RC pesticides",
+                "Established since 2015",
+                "Written service scope",
+                "Product label-led precautions",
+                "Verified pesticide supply",
               ].map((item) => (
                 <li key={item} className="flex items-center gap-2.5 text-[14.5px] font-semibold">
                   <span className="w-[22px] h-[22px] rounded-full bg-[#e9ae22] text-[#061f18] flex items-center justify-center shrink-0">
@@ -127,23 +122,6 @@ export default function HomePage() {
                 </li>
               ))}
             </ul>
-
-            {/* Dual Pill CTAs */}
-            <div className="flex flex-wrap gap-3 pt-2">
-              <a href={SITE_CONFIG.phoneHref} className="btn-pill btn-pill-gold px-6 py-3.5">
-                <Phone className="w-4 h-4" />
-                Call {SITE_CONFIG.phoneDisplay}
-              </a>
-              <a
-                href={buildWhatsAppUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-pill btn-pill-wa px-6 py-3.5"
-              >
-                <MessageCircle className="w-4 h-4" />
-                WhatsApp Now
-              </a>
-            </div>
 
             {/* Social Proof Avatars */}
             <div className="flex items-center gap-3.5 pt-4 border-t border-white/15">
@@ -176,35 +154,34 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Right Floating White Quote Form */}
-          <QuoteForm />
+          <HomeInquiryForm />
         </div>
       </section>
 
-      {/* 2. FLOATING OVERLAPPING ASSURE CARD (Exact Reference Shape: 1px #dbe5df Hairline Grid) */}
-      <section className="relative z-10 -mt-10 lg:-mt-12 pb-6">
+      {/* 2. SERVICE PROMISES */}
+      <section id="promise" className="relative z-10 -mt-10 lg:-mt-12 pb-6 scroll-mt-24">
         <div className="section-container">
           <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px overflow-hidden rounded-[24px] bg-[#dbe5df] shadow-[0_10px_30px_-12px_rgba(8,40,31,0.22)]">
             {[
               {
                 icon: ShieldCheck,
-                title: "Price Fixed First",
-                sub: "Exact quote confirmed before work begins.",
+                title: "Written Service Scope",
+                sub: "Scope and charges are confirmed before work begins.",
               },
               {
                 icon: Check,
-                title: "Odourless Kitchen Gel",
-                sub: "Zero smell — use your kitchen the same day.",
+                title: "Treatment Precautions",
+                sub: "Application and re-entry follow the product label.",
               },
               {
                 icon: FlaskConical,
-                title: "Genuine Pesticides",
-                sub: "CIB&RC & WHO-aligned supplies & foggers.",
+                title: "Product Enquiries",
+                sub: "Registration and approved use are checked by product.",
               },
               {
                 icon: Award,
-                title: "ISO 9001:2015 & NIPHM",
-                sub: "APCA & BNI accredited team since 2015.",
+                title: "Written Scope",
+                sub: "Service details are agreed before work begins.",
               },
             ].map((item) => {
               const IconComp = item.icon;
@@ -240,7 +217,7 @@ export default function HomePage() {
               <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[24px] border border-[#dbe5df]">
                 <Image
                   src="/images/krupa-banner.jpg"
-                  alt="Krupa Pest Management Official Banner — Chairman K. Veda, Since 2015, ISO 9001:2015, NIPHM, APCA, BNI"
+                  alt="Krupa Pest Management official banner — Chairman K. Veda, established 2015, ISO 9001:2015, APCA and BNI"
                   fill
                   sizes="(max-width: 1024px) 100vw, 45vw"
                   className="object-cover"
@@ -248,10 +225,10 @@ export default function HomePage() {
               </div>
               <div className="absolute left-3.5 bottom-3.5 flex items-center gap-3 px-4 py-2.5 rounded-[14px] bg-[#08281f] text-white shadow-lg">
                 <strong className="text-[28px] font-extrabold leading-none text-[#e9ae22] font-[Urbanist,sans-serif]">
-                  11+
+                  EST.
                 </strong>
                 <span className="text-xs font-semibold leading-tight max-w-[7rem]">
-                  Years Trusted Since 2015
+                  Established 2015
                 </span>
               </div>
             </div>
@@ -264,9 +241,8 @@ export default function HomePage() {
             </h2>
             <p className="text-base text-[#11241d] leading-relaxed">
               Founded in 2015 under Chairman <strong>{SITE_CONFIG.chairman}</strong>, we combine
-              certified residential &amp; commercial pest control <strong>Service</strong>, genuine{" "}
-              <strong>Sales</strong> of public-health pesticides and equipment, and{" "}
-              <strong>NIPHM-aligned Training</strong>—delivering{" "}
+              certified residential &amp; commercial pest control <strong>Service</strong> and genuine{" "}
+              <strong>Sales</strong> of public-health pesticides and equipment—delivering{" "}
               <em>&ldquo;{SITE_CONFIG.taglineHero}&rdquo;</em>.
             </p>
 
@@ -274,7 +250,7 @@ export default function HomePage() {
             <ul className="flex flex-wrap gap-2 pt-1">
               {[
                 "ISO 9001:2015 Certified",
-                "NIPHM Aligned",
+                "IPM-Based Methods",
                 "APCA Member (Estd. 2004)",
                 "BNI® Trusted Partner",
                 "Registered Trademark ®",
@@ -294,9 +270,6 @@ export default function HomePage() {
             <div className="flex flex-wrap gap-3 pt-3">
               <Link href="/about" className="btn-pill btn-pill-dark">
                 Meet Chairman {SITE_CONFIG.chairman}
-              </Link>
-              <Link href="/training" className="btn-pill btn-pill-outline">
-                Explore Training Division
               </Link>
             </div>
           </div>
@@ -390,70 +363,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. DARK EVERGREEN "KNOW THE PRICE BEFORE WE START" BAND WITH GLASS TILES */}
-      <section id="promise" className="relative overflow-hidden py-16 lg:py-24 bg-[#08281f] text-white/85 scroll-mt-24">
-        <div
-          className="pointer-events-none absolute -right-44 -top-44 w-[500px] h-[500px] rounded-full"
-          style={{
-            background: "radial-gradient(circle, rgba(233,174,34,0.2), transparent 65%)",
-          }}
-        />
-        <div className="relative section-container grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-          <div>
-            <span className="eyebrow-bar eyebrow-bar--gold">Price Fixed First</span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white mt-2">
-              Know the exact price before we start.
-            </h2>
-            <p className="mt-4 text-base text-white/80 leading-relaxed">
-              Every customer gets a transparent written quote based on square footage and pest
-              severity before any work begins. Site inspections are free for quotes above ₹10,000,
-              pre-construction sites, and commercial AMCs.
-            </p>
-            <div className="flex flex-wrap gap-3 mt-7">
-              <a href={SITE_CONFIG.phoneHref} className="btn-pill btn-pill-gold">
-                <Phone className="w-4 h-4" /> Call {SITE_CONFIG.phoneDisplay}
-              </a>
-              <Link
-                href="/pricing"
-                className="btn-pill border-white/30 text-white hover:bg-white hover:text-[#061f18]"
-              >
-                Full Pricing Guide
-              </Link>
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            {[
-              { small: "Cockroach Gel", price: "₹799", note: "Odourless kitchen treatment" },
-              { small: "Bed Bugs (2-Stage)", price: "₹1,299", note: "Egg & adult guarantee" },
-              { small: "Anti-Termite", price: "₹1,499", note: "Up to 10-year warranty" },
-              { small: "Commercial AMC", price: "Free Audit", note: "FSSAI & ISO logs" },
-            ].map((tile) => (
-              <div
-                key={tile.small}
-                className="flex flex-col gap-1 p-5 rounded-[16px] bg-white/[0.06] border border-white/[0.12]"
-              >
-                <small className="text-xs font-semibold text-white/65">{tile.small}</small>
-                <strong className="text-3xl sm:text-4xl font-extrabold text-[#e9ae22] font-[Urbanist,sans-serif]">
-                  {tile.price}
-                </strong>
-                <span className="text-sm text-white/85">{tile.note}</span>
-              </div>
-            ))}
-            <div className="flex items-center gap-2.5 p-3.5 rounded-[12px] bg-white/[0.04] text-sm font-semibold text-white">
-              <Check className="w-4 h-4 text-[#e9ae22] stroke-[3] shrink-0" />
-              Zero hidden post-work charges
-            </div>
-            <div className="flex items-center gap-2.5 p-3.5 rounded-[12px] bg-white/[0.04] text-sm font-semibold text-white">
-              <Check className="w-4 h-4 text-[#e9ae22] stroke-[3] shrink-0" />
-              Same-day Tirupati &amp; multi-city slots
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 6. INTERACTIVE PRICING EXPLORER */}
-      <InteractivePricingSection />
 
       {/* 7. ANIMATED STATS */}
       <AnimatedStatsBar stats={SITE_CONFIG.stats} />
@@ -472,9 +381,9 @@ export default function HomePage() {
             {[
               {
                 num: "01",
-                icon: Phone,
-                title: "Call, WhatsApp or book online",
-                desc: "Tell us your pest issue, pesticide order, or training need via our 60-second form or 08639888638.",
+                icon: ClipboardCheck,
+                title: "Send your enquiry",
+                desc: "Share your location, property type and the service you need.",
               },
               {
                 num: "02",
@@ -486,7 +395,7 @@ export default function HomePage() {
                 num: "03",
                 icon: ShieldCheck,
                 title: "Certified treatment & warranty",
-                desc: "NIPHM-aligned technicians deploy odourless gels or non-repellent barriers with written warranty.",
+                desc: "Technicians follow the approved label and treatment scope agreed before work.",
               },
             ].map((step, i) => {
               const StepIcon = step.icon;
@@ -518,7 +427,7 @@ export default function HomePage() {
       <section className="py-16 lg:py-24 bg-white">
         <div className="section-container grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           <div>
-            <span className="eyebrow-bar">Sales • Service • Training</span>
+            <span className="eyebrow-bar">Sales • Service</span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-[#08281f] mt-2">
               Protecting Homes, Hospitality, Healthcare &amp; Industry
             </h2>
@@ -556,7 +465,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 11. PESTICIDES & TRAINING HUB (Dark Evergreen Technical Catalog) */}
+      {/* 11. PESTICIDES HUB (Dark Evergreen Technical Catalog) */}
       <section className="py-16 lg:py-24 bg-[#08281f] text-white">
         <div className="section-container">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
@@ -576,12 +485,6 @@ export default function HomePage() {
             <div className="flex flex-wrap gap-2.5 shrink-0">
               <Link href="/pesticides" className="btn-pill btn-pill-gold">
                 All Pesticides <ArrowRight className="w-4 h-4" />
-              </Link>
-              <Link
-                href="/training"
-                className="btn-pill border-white/30 text-white hover:bg-white hover:text-[#061f18]"
-              >
-                <GraduationCap className="w-4 h-4" /> IPM Training
               </Link>
             </div>
           </div>
@@ -811,52 +714,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 15. FINAL CALL-TO-ACTION BAND WITH REFERENCE-STYLE PHONE BOX */}
-      <section className="relative overflow-hidden py-16 lg:py-20 bg-[#08281f] text-white">
-        <div className="section-container grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-8 items-center">
-          <div>
-            <span className="eyebrow-bar eyebrow-bar--gold">Protecting What Matters</span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white mt-2">
-              Ready for Pest-Free Living? Get Your Fixed Quote Now.
-            </h2>
-            <p className="mt-3 text-base text-white/80 max-w-xl">
-              Speak directly with our Tirupati HQ desk for same-day service, genuine pesticide
-              supply, or NIPHM-aligned training batches.
-            </p>
-            <div className="flex flex-wrap gap-3 mt-6">
-              <a
-                href={buildWhatsAppUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-pill btn-pill-wa"
-              >
-                <MessageCircle className="w-4 h-4" /> WhatsApp Quote
-              </a>
-              <Link href="/#quote-form" className="btn-pill btn-pill-gold">
-                Book Online in 60s
-              </Link>
-            </div>
-          </div>
-
-          <a
-            href={SITE_CONFIG.phoneHref}
-            className="flex items-center gap-4 p-6 rounded-[24px] bg-[#e9ae22] text-[#061f18] shadow-[0_20px_40px_-15px_rgba(0,0,0,0.45)] hover:scale-[1.02] transition-transform"
-          >
-            <span className="w-14 h-14 rounded-full bg-[#061f18] text-[#e9ae22] flex items-center justify-center shrink-0">
-              <Phone className="w-6 h-6" />
-            </span>
-            <div>
-              <small className="block text-xs font-bold uppercase tracking-wider">
-                Direct Dispatch Line (7 AM – 10 PM)
-              </small>
-              <strong className="block text-2xl sm:text-3xl font-extrabold font-[Urbanist,sans-serif]">
-                {SITE_CONFIG.phoneDisplay}
-              </strong>
-              <span className="text-xs font-bold">{SITE_CONFIG.email}</span>
-            </div>
-          </a>
-        </div>
-      </section>
     </>
   );
 }

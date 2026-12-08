@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 import { SITE_CONFIG, buildWhatsAppUrl } from "@/data/site";
 
-type SegmentMode = "home" | "business" | "sales-training";
+type SegmentMode = "home" | "business" | "sales";
 
 const PROBLEM_OPTIONS: {
   label: string;
@@ -27,8 +27,7 @@ const PROBLEM_OPTIONS: {
   { label: "House Fly & General Disinfection", short: "House Fly", estimate: "From ₹899", mode: "home" },
   { label: "Commercial AMC (Hotel / Hospital / Office)", short: "Commercial AMC", estimate: "Free Audit", mode: "business" },
   { label: "Restaurant & Warehouse FSSAI Pest Control", short: "FSSAI Audit", estimate: "Free Audit", mode: "business" },
-  { label: "Buy Genuine Pesticides / Sprayers / Foggers", short: "Buy Pesticides", estimate: "Retail & Bulk", mode: "sales-training" },
-  { label: "Pest Control & IPM Training (NIPHM-Aligned)", short: "IPM Training", estimate: "Next Batch", mode: "sales-training" },
+  { label: "Buy Genuine Pesticides / Sprayers / Foggers", short: "Buy Pesticides", estimate: "Retail & Bulk", mode: "sales" },
 ];
 
 const PROPERTY_MAP: Record<SegmentMode, string[]> = {
@@ -39,11 +38,10 @@ const PROPERTY_MAP: Record<SegmentMode, string[]> = {
     "Hospital / Clinic / School",
     "Warehouse / Factory",
   ],
-  "sales-training": [
+  sales: [
     "Homeowner / Farm Buyer",
     "Pesticide Dealer / PCO Bulk",
     "Apartment Association",
-    "Training Trainee / Corporate Staff",
   ],
 };
 
@@ -202,7 +200,7 @@ export function QuoteForm({
               [
                 { id: "home", label: "For Homes" },
                 { id: "business", label: "Business" },
-                { id: "sales-training", label: "Sales / Training" },
+                { id: "sales", label: "Sales" },
               ] as const
             ).map((tab) => {
               const active = segment === tab.id;

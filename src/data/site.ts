@@ -15,7 +15,7 @@ export const SITE_CONFIG = {
   taglineHero: "A Cleaner, Safer, Healthier Tomorrow",
   taglineScript: "Pest Free Living",
   motto: "Protecting What Matters",
-  pillars: ["Sales", "Service", "Training"] as const,
+  pillars: ["Sales", "Service"] as const,
   address: {
     streetAddress:
       "Door No: 18-3-51, Ground Floor-Office, Room 1, Shanthi Nagar, Revenue Ward 18, Near Municipal Park, Khadi Colony",
@@ -38,12 +38,6 @@ export const SITE_CONFIG = {
         "Internationally audited quality management system ensuring standardized, safe, and traceable pest control and pesticide supply operations.",
     },
     {
-      code: "NIPHM",
-      title: "NIPHM Trained & Aligned",
-      description:
-        "Protocols aligned with the National Institute of Plant Health Management (NIPHM), Ministry of Agriculture & Farmers Welfare, Government of India.",
-    },
-    {
       code: "APCA",
       title: "Andhra Pest Control Association (Estd. 2004)",
       description:
@@ -57,10 +51,10 @@ export const SITE_CONFIG = {
     },
   ],
   stats: [
-    { label: "Years of Excellence", value: "11+", detail: "Serving Since 2015" },
-    { label: "Homes & Businesses Protected", value: "18,500+", detail: "Across AP, Telangana & India" },
-    { label: "Repeat & AMC Retention", value: "96%", detail: "Upfront Fixed Pricing" },
-    { label: "Eco & Odourless Formulations", value: "100%", detail: "CIB&RC / WHO-Aligned" },
+    { label: "Established", value: "Since 2015", detail: "Tirupati, Andhra Pradesh" },
+    { label: "Service Plans", value: "Written", detail: "Scope and price confirmed before work" },
+    { label: "Pest Management", value: "IPM-led", detail: "Methods selected for the site and target pest" },
+    { label: "Product Use", value: "Label-led", detail: "Use and precautions depend on the exact product" },
   ],
   testimonials: [
     {
@@ -77,7 +71,7 @@ export const SITE_CONFIG = {
       rating: 5,
       service: "Commercial AMC & Disinfection",
       quote:
-        "We rely on Krupashield Pest Management (OPC) Pvt Ltd for monthly clinic sanitization and rodent/cockroach AMC. Their NIPHM-trained staff deliver compliant audit logs every visit.",
+        "We rely on Krupashield Pest Management (OPC) Pvt Ltd for monthly clinic sanitization and rodent/cockroach AMC. Their team provides service records for every visit.",
     },
     {
       name: "Suresh Babu Naidu",
@@ -85,7 +79,7 @@ export const SITE_CONFIG = {
       rating: 5,
       service: "Pre-Construction Termite Treatment",
       quote:
-        "From genuine termiticide supply to certified foundation soil treatment, K. Veda's team provides unmatched technical knowledge and 10-year warranty documentation.",
+        "From termiticide supply to foundation soil treatment, K. Veda's team provides technical guidance and written service documentation.",
     },
     {
       name: "Anitha Krishnan",
@@ -100,32 +94,27 @@ export const SITE_CONFIG = {
     {
       question: "What makes Krupa Pest Management different from ordinary pest control companies?",
       answer:
-        "Founded in 2015 under Chairman K. Veda and operating as Krupashield Pest Management (OPC) Private Limited, we are an ISO 9001:2015 Certified company aligned with NIPHM (National Institute of Plant Health Management), APCA, and BNI. Unlike unverified operators, we combine all three pillars—Sales of genuine CIB&RC-approved pesticides, certified residential/commercial Service, and professional Training—with transparent 'Price Fixed First' quotes.",
+        "Founded in 2015 under Chairman K. Veda and operating as Krupashield Pest Management (OPC) Private Limited, we are an ISO 9001:2015 certified company and APCA and BNI member. We provide pest control services and pesticide sales, with written scope and charges confirmed before work begins.",
     },
     {
       question: "Do you sell genuine pesticides, termiticides, and pest control equipment?",
       answer:
-        "Yes. Under our Sales division, we supply genuine public-health pesticides, termiticides (Imidacloprid, Fipronil, Bifenthrin), cockroach & ant gel baits, rodenticides, mosquito larvicides (Temephos, Bti), botanical/herbal bio-pesticides, and sprayers/fogging equipment with full safety & dosage guidance.",
+        "Contact us to ask about a specific product and pack. Before confirming any supply, verify the exact formulation's registration, permitted use, label directions, and current availability. Agricultural, household, public-health, and professional-use products are not interchangeable.",
     },
     {
       question: "Are your pest control treatments safe for children, elderly family members, and pets?",
       answer:
-        "Yes. We prioritize Integrated Pest Management (IPM), WHO/CIB&RC-approved low-toxicity formulations, and odourless gel baits for kitchens and bedrooms so homes and offices can remain operational the same day with minimal disruption.",
+        "No treatment can be described as universally safe for every person, pet, product, or site. Risks and re-entry timing depend on the exact registered product, label directions, application method, ventilation, and site conditions. Tell the technician about children, pets, health sensitivities, and aquariums, and follow the written precautions before re-entry.",
     },
     {
       question: "How does your 'Price Fixed First' policy work?",
       answer:
-        "Every customer receives a clear, written price confirmation based on property size, pest severity, and chosen treatment method before any work begins. There are zero surprise add-ons, and site inspections are free for commercial AMC, pre-construction, and quotations above ₹10,000.",
+        "Before work begins, ask for a written quote showing the property or area measured, treatment scope, applicable taxes (including whether GST is included), visit or travel charges, any warranty and exclusions, and quote validity. Work outside the agreed scope should be discussed and approved in writing before extra charges are incurred.",
     },
     {
       question: "Which cities and regions do you cover for pest control services and pesticide supply?",
       answer:
-        "Our headquarters is in Tirupati, Andhra Pradesh (Shanthi Nagar, Khadi Colony), with rapid service dispatch across Tirupati, Chittoor, Nellore, Kadapa, Vijayawada, Visakhapatnam, Hyderabad, Secunderabad, Bengaluru, and Chennai. Our pesticide supply, commercial consulting, and NIPHM-aligned training serve clients across India and guide international best practices.",
-    },
-    {
-      question: "Do you provide pest control training and certification guidance?",
-      answer:
-        "Yes. Our Training division conducts structured workshops on Integrated Pest Management (IPM), safe pesticide dilution and application, anti-termite engineering, and public-health vector control aligned with NIPHM standards for technicians, facility managers, and aspiring pest control entrepreneurs.",
+        "Our headquarters is in Tirupati, Andhra Pradesh (Shanthi Nagar, Khadi Colony), with service availability depending on location. Contact us to confirm coverage and product supply availability.",
     },
   ],
 } as const;

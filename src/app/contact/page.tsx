@@ -34,7 +34,7 @@ export default function ContactPage() {
             </h1>
             <p className="text-base text-slate-600 leading-relaxed">
               Reach out for residential or commercial pest control dispatch, genuine pesticide &amp;
-              equipment sales, or NIPHM-aligned training inquiries.
+              equipment sales inquiries.
             </p>
 
             <div className="rounded-2xl border border-emerald-200 bg-white p-6 space-y-4 shadow-xs">
