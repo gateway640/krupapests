@@ -206,7 +206,7 @@ export function InteractivePricingSection() {
   const cards = PRICE_TABS[tab];
 
   return (
-    <section className="py-14 lg:py-20 bg-white">
+    <section id="pricing" className="py-14 lg:py-20 bg-white scroll-mt-24">
       <div className="section-container">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
           <div>

@@ -304,7 +304,7 @@ export default function HomePage() {
       </section>
 
       {/* 4. SERVICES GRID (Exact Reference Cards: 3-Column + Overlapping #0b3b2d Icon Badge) */}
-      <section className="py-16 lg:py-24 bg-[#eef5f0]">
+      <section id="services" className="py-16 lg:py-24 bg-[#eef5f0] scroll-mt-24">
         <div className="section-container">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-10">
             <div>
@@ -391,7 +391,7 @@ export default function HomePage() {
       </section>
 
       {/* 5. DARK EVERGREEN "KNOW THE PRICE BEFORE WE START" BAND WITH GLASS TILES */}
-      <section className="relative overflow-hidden py-16 lg:py-24 bg-[#08281f] text-white/85">
+      <section id="promise" className="relative overflow-hidden py-16 lg:py-24 bg-[#08281f] text-white/85 scroll-mt-24">
         <div
           className="pointer-events-none absolute -right-44 -top-44 w-[500px] h-[500px] rounded-full"
           style={{
@@ -459,7 +459,7 @@ export default function HomePage() {
       <AnimatedStatsBar stats={SITE_CONFIG.stats} />
 
       {/* 8. PEST-FREE IN 3 SIMPLE STEPS (Exact Reference Cards with Giant Faded Numbers) */}
-      <section className="py-16 lg:py-24 bg-white">
+      <section id="how" className="py-16 lg:py-24 bg-white scroll-mt-24">
         <div className="section-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="eyebrow-bar justify-center">How It Works</span>
@@ -649,7 +649,7 @@ export default function HomePage() {
       <ReviewsCarouselSection />
 
       {/* 13. SERVICE LOCATIONS & GLOBAL GUIDES */}
-      <section className="py-16 lg:py-24 bg-white">
+      <section id="locations" className="py-16 lg:py-24 bg-white scroll-mt-24">
         <div className="section-container space-y-14">
           {/* Locations Grid */}
           <div>
@@ -799,7 +799,7 @@ export default function HomePage() {
       </section>
 
       {/* 14. FAQS */}
-      <section className="py-16 lg:py-24 bg-[#eef5f0]">
+      <section id="faq" className="py-16 lg:py-24 bg-[#eef5f0] scroll-mt-24">
         <div className="section-container max-w-4xl">
           <div className="text-center mb-10">
             <span className="eyebrow-bar justify-center">Frequently Asked Questions</span>
