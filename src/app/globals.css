@@ -1,0 +1,231 @@
+@import "tailwindcss";
+
+:root {
+  --green-950: #061f18;
+  --green-900: #08281f;
+  --green-800: #0b3b2d;
+  --green-700: #134a39;
+  --green-600: #1b6a50;
+  --mint: #eef5f0;
+  --mint-deep: #dcebe2;
+  --gold: #e9ae22;
+  --gold-soft: #f6d27a;
+  --gold-deep: #a97a0c;
+  --ink: #11241d;
+  --muted: #56675f;
+  --line: #dbe5df;
+  --wa: #25d366;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-sm: 0 1px 2px rgba(8, 40, 31, 0.06), 0 2px 8px rgba(8, 40, 31, 0.05);
+  --shadow: 0 10px 30px -12px rgba(8, 40, 31, 0.22);
+  --shadow-lg: 0 30px 60px -20px rgba(6, 31, 24, 0.45);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: var(--ink);
+    font-family: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Urbanist", "Inter", ui-sans-serif, system-ui, sans-serif;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+  }
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--green-950);
+}
+
+.section-container {
+  width: 100%;
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+@media (min-width: 640px) {
+  .section-container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-container {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+/* Pulsing live dispatch indicator */
+.live-dot {
+  position: relative;
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #3ddc84;
+  flex-shrink: 0;
+}
+
+.live-dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: inherit;
+  animation: livePulse 2s var(--ease) infinite;
+}
+
+@keyframes livePulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(2.8);
+    opacity: 0;
+  }
+}
+
+/* Reference Eyebrow with 22px gold line */
+.eyebrow-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--green-600);
+}
+
+.eyebrow-bar::before {
+  content: "";
+  width: 22px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--gold);
+}
+
+.eyebrow-bar--gold {
+  color: var(--gold);
+}
+
+/* Exact Reference Pill Buttons */
+.btn-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 46px;
+  padding: 0.7rem 1.35rem;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: transform 0.2s var(--ease), background-color 0.2s, box-shadow 0.2s, color 0.2s,
+    border-color 0.2s;
+  cursor: pointer;
+}
+
+.btn-pill:hover {
+  transform: translateY(-2px);
+}
+
+.btn-pill:active {
+  transform: translateY(0);
+}
+
+.btn-pill-gold {
+  background: var(--gold);
+  color: var(--green-950);
+  box-shadow: 0 8px 20px -8px rgba(233, 174, 34, 0.7);
+}
+
+.btn-pill-gold:hover {
+  background: #f2bb35;
+}
+
+.btn-pill-dark {
+  background: var(--green-800);
+  color: #ffffff;
+}
+
+.btn-pill-dark:hover {
+  background: var(--green-700);
+}
+
+.btn-pill-wa {
+  background: var(--wa);
+  color: #06351c;
+}
+
+.btn-pill-wa:hover {
+  background: #2fe072;
+}
+
+.btn-pill-outline {
+  border-color: var(--green-800);
+  color: var(--green-800);
+  background: transparent;
+}
+
+.btn-pill-outline:hover {
+  background: var(--green-800);
+  color: #ffffff;
+}
+
+/* Reference Card Elevation (-4px hover + crisp --shadow) */
+.card-lift {
+  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s;
+}
+
+.card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+/* Scroll Reveal */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+}
+
+.reveal-up.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-up {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .card-lift:hover,
+  .btn-pill:hover {
+    transform: none;
+  }
+}
