@@ -18,27 +18,23 @@ export function absoluteUrl(path: string): string {
 
 export function buildMetadata(input: PageMetaInput): Metadata {
   const url = absoluteUrl(input.path);
+  const title = input.title
+    .replace(/\b(?:Krupashield|Krupa)(?:\s+Pest\s+Management)?(?:\s*\(OPC\)\s*(?:Pvt|Private)\s*Ltd)?\b/gi, "")
+    .replace(/(?:\s*\|\s*)+/g, " – ")
+    .replace(/^\s*[|–—-]\s*|\s*[|–—-]\s*$/g, "")
+    .trim();
   return {
-    title: input.title,
+    title: title || input.title,
     description: input.description,
     keywords: input.keywords,
     category: "Pest Control & Pesticides",
-    alternates: {
-      canonical: url,
-      languages: {
-        "en-IN": url,
-        "en-US": url,
-        "en-GB": url,
-        "x-default": url,
-      },
-    },
+    alternates: { canonical: url },
     openGraph: {
-      title: input.title,
+      title: title || input.title,
       description: input.description,
       url,
       siteName: SITE_CONFIG.brandName,
       locale: "en_IN",
-      alternateLocale: ["en_US", "en_GB", "en_AU"],
       type: input.type || "website",
       publishedTime: input.publishedTime,
       modifiedTime: input.modifiedTime,
@@ -53,7 +49,7 @@ export function buildMetadata(input: PageMetaInput): Metadata {
     },
     twitter: {
       card: "summary_large_image",
-      title: input.title,
+      title: title || input.title,
       description: input.description,
       images: [absoluteUrl("/images/krupa-banner.jpg")],
     },
@@ -204,13 +200,6 @@ export function getOrganizationAndLocalBusinessSchema() {
             name: "NIPHM (National Institute of Plant Health Management)",
           },
         ],
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: "4.9",
-          reviewCount: "640",
-          bestRating: "5",
-          worstRating: "1",
-        },
         contactPoint: {
           "@type": "ContactPoint",
           telephone: "+91-8639888638",

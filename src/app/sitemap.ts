@@ -8,71 +8,61 @@ import { SEO_GUIDES } from "@/data/guides";
 import { absoluteUrl } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
-
   const staticRoutes: MetadataRoute.Sitemap = [
-    { url: absoluteUrl("/"), lastModified: now, changeFrequency: "weekly", priority: 1.0 },
-    { url: absoluteUrl("/services"), lastModified: now, changeFrequency: "weekly", priority: 0.95 },
-    { url: absoluteUrl("/pesticides"), lastModified: now, changeFrequency: "weekly", priority: 0.95 },
+    { url: absoluteUrl("/"), changeFrequency: "weekly", priority: 1.0 },
+    { url: absoluteUrl("/services"), changeFrequency: "weekly", priority: 0.95 },
+    { url: absoluteUrl("/pesticides"), changeFrequency: "weekly", priority: 0.95 },
     {
       url: absoluteUrl("/best-pesticides-in"),
-      lastModified: now,
       changeFrequency: "weekly",
       priority: 0.92,
     },
-    { url: absoluteUrl("/training"), lastModified: now, changeFrequency: "monthly", priority: 0.85 },
-    { url: absoluteUrl("/locations"), lastModified: now, changeFrequency: "weekly", priority: 0.9 },
-    { url: absoluteUrl("/guides"), lastModified: now, changeFrequency: "weekly", priority: 0.9 },
-    { url: absoluteUrl("/pricing"), lastModified: now, changeFrequency: "monthly", priority: 0.8 },
-    { url: absoluteUrl("/about"), lastModified: now, changeFrequency: "monthly", priority: 0.75 },
-    { url: absoluteUrl("/contact"), lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: absoluteUrl("/training"), changeFrequency: "monthly", priority: 0.85 },
+    { url: absoluteUrl("/locations"), changeFrequency: "weekly", priority: 0.9 },
+    { url: absoluteUrl("/guides"), changeFrequency: "weekly", priority: 0.9 },
+    { url: absoluteUrl("/pricing"), changeFrequency: "monthly", priority: 0.8 },
+    { url: absoluteUrl("/about"), changeFrequency: "monthly", priority: 0.75 },
+    { url: absoluteUrl("/contact"), changeFrequency: "monthly", priority: 0.8 },
     {
       url: absoluteUrl("/privacy-policy"),
-      lastModified: now,
       changeFrequency: "yearly",
       priority: 0.3,
     },
-    { url: absoluteUrl("/terms"), lastModified: now, changeFrequency: "yearly", priority: 0.3 },
+    { url: absoluteUrl("/terms"), changeFrequency: "yearly", priority: 0.3 },
   ];
 
   const serviceRoutes: MetadataRoute.Sitemap = PEST_SERVICES.map((s) => ({
     url: absoluteUrl(`/services/${s.slug}`),
-    lastModified: now,
     changeFrequency: "weekly",
     priority: 0.9,
   }));
 
   const pesticideRoutes: MetadataRoute.Sitemap = PESTICIDE_CATEGORIES.map((p) => ({
     url: absoluteUrl(`/pesticides/${p.slug}`),
-    lastModified: now,
     changeFrequency: "weekly",
     priority: 0.9,
   }));
 
   const moleculeRoutes: MetadataRoute.Sitemap = PESTICIDE_MOLECULES.map((m) => ({
     url: absoluteUrl(`/pesticides/molecule/${m.slug}`),
-    lastModified: now,
     changeFrequency: "weekly",
     priority: 0.9,
   }));
 
   const industryRoutes: MetadataRoute.Sitemap = INDUSTRY_SECTORS.map((ind) => ({
     url: absoluteUrl(`/industries/${ind.slug}`),
-    lastModified: now,
     changeFrequency: "monthly",
     priority: 0.85,
   }));
 
   const locationRoutes: MetadataRoute.Sitemap = SERVICE_LOCATIONS.map((loc) => ({
     url: absoluteUrl(`/locations/${loc.slug}`),
-    lastModified: now,
     changeFrequency: "weekly",
     priority: loc.isHeadquarters ? 0.94 : loc.tier === "Metro / Major City" ? 0.88 : 0.84,
   }));
 
   const bestPesticidesByCityRoutes: MetadataRoute.Sitemap = SERVICE_LOCATIONS.map((loc) => ({
     url: absoluteUrl(`/best-pesticides-in/${loc.slug}`),
-    lastModified: now,
     changeFrequency: "weekly",
     priority: loc.isHeadquarters ? 0.94 : loc.tier === "Metro / Major City" ? 0.9 : 0.85,
   }));

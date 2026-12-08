@@ -134,7 +134,7 @@ export default async function BestPesticidesInCityPage({
             </h1>
 
             <p className="text-white/80 text-base leading-relaxed">
-              {loc.intro}
+              Explore pesticide categories and active-ingredient information for buyers in {loc.city}, {loc.district}, {loc.state}. Recommendations depend on the target pest, intended use and locally registered product label; confirm current formulation, pack size, availability and delivery options with our team before ordering.
             </p>
 
             <div className="rounded-[20px] bg-white/8 border border-white/15 p-4 space-y-2">

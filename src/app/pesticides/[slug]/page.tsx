@@ -47,24 +47,8 @@ export default async function PesticideDetailPage({
     itemListElement: cat.activeIngredients.map((ai, i) => ({
       "@type": "ListItem",
       position: i + 1,
-      item: {
-        "@type": "Product",
-        name: `${ai.name} (${ai.concentration})`,
-        description: `${ai.modeOfAction}. Target pests: ${ai.targetPests}`,
-        brand: {
-          "@type": "Brand",
-          name: SITE_CONFIG.brandName,
-        },
-        offers: {
-          "@type": "Offer",
-          priceCurrency: "INR",
-          availability: "https://schema.org/InStock",
-          seller: {
-            "@type": "Organization",
-            name: SITE_CONFIG.legalName,
-          },
-        },
-      },
+      name: `${ai.name} (${ai.concentration})`,
+      description: `${ai.modeOfAction}. Target pests: ${ai.targetPests}`,
     })),
   };
 

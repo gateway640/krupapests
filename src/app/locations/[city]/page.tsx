@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight, CheckCircle2, Clock, FlaskConical, MapPin } from
 import { SERVICE_LOCATIONS, getLocationBySlug } from "@/data/locations";
 import { getMoleculeBySlug } from "@/data/molecules";
 import { PEST_SERVICES } from "@/data/services";
+import { SITE_CONFIG } from "@/data/site";
 import { QuoteForm } from "@/components/QuoteForm";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { JsonLd } from "@/components/JsonLd";
@@ -24,8 +25,8 @@ export async function generateMetadata({
   if (!loc) return {};
 
   return buildMetadata({
-    title: loc.metaTitle,
-    description: loc.metaDescription,
+    title: `Pest Control in ${loc.city}, ${loc.state} | Residential & Commercial Services | Krupa Pest Management`,
+    description: `Explore residential and commercial pest control services in ${loc.city}, ${loc.district}, ${loc.state}. Get information about termite, cockroach, bed bug, rodent and mosquito treatments, service areas and a written quote before work begins. Call ${SITE_CONFIG.phoneDisplay}.`,
     path: `/locations/${loc.slug}`,
     keywords: loc.keywords,
   });

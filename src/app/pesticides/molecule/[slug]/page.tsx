@@ -38,31 +38,22 @@ export default async function MoleculeDetailPage({
   const mol = getMoleculeBySlug(slug);
   if (!mol) notFound();
 
-  const productSchema = {
+  const chemicalReferenceSchema = {
     "@context": "https://schema.org",
-    "@type": "Product",
-    name: mol.name,
-    category: mol.pesticideType,
+    "@type": "WebPage",
+    name: `${mol.name} pesticide reference`,
     description: `${mol.overview} Formulations: ${mol.commonFormulations}`,
     url: absoluteUrl(`/pesticides/molecule/${mol.slug}`),
-    brand: {
-      "@type": "Brand",
-      name: SITE_CONFIG.brandName,
-    },
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "INR",
-      availability: "https://schema.org/InStock",
-      seller: {
-        "@type": "Organization",
-        name: SITE_CONFIG.legalName,
-      },
+    about: {
+      "@type": "ChemicalSubstance",
+      name: mol.name,
+      description: mol.overview,
     },
   };
 
   return (
     <>
-      <JsonLd data={productSchema} />
+      <JsonLd data={chemicalReferenceSchema} />
       <JsonLd
         data={getBreadcrumbSchema([
           { name: "Home", path: "/" },
