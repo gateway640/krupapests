@@ -176,6 +176,16 @@
   background: var(--green-700);
 }
 
+.header-quote-cta {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .header-quote-cta {
+    display: inline-flex;
+  }
+}
+
 .btn-pill-wa {
   background: var(--wa);
   color: #06351c;

@@ -33,6 +33,10 @@ export const metadata: Metadata = {
   authors: [{ name: SITE_CONFIG.chairman }],
   creator: SITE_CONFIG.legalName,
   publisher: SITE_CONFIG.legalName,
+  icons: {
+    icon: "/images/krupa-mark.png",
+    apple: "/images/krupa-mark.png",
+  },
   formatDetection: {
     email: true,
     address: true,

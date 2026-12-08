@@ -1,6 +1,6 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Mail, MapPin, Phone, ShieldCheck, Globe } from "lucide-react";
-import { KrupaLogoMark } from "@/components/PestIcon";
 import { SITE_CONFIG } from "@/data/site";
 import { PEST_SERVICES } from "@/data/services";
 import { PESTICIDE_CATEGORIES } from "@/data/pesticides";
@@ -42,19 +42,18 @@ export function Footer() {
       <div className="section-container py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
         <div className="lg:col-span-2 space-y-4">
           <div className="flex items-center gap-3">
-            <div className="rounded-full bg-white p-1">
-              <KrupaLogoMark className="w-10 h-10" />
-            </div>
-            <div>
-              <p className="text-lg font-extrabold tracking-wide text-white font-[Urbanist,sans-serif]">
-                KRUPA <span className="text-[#e9ae22]">PEST</span> MANAGEMENT
-              </p>
-              <p className="text-xs font-bold text-[#f6d27a]">{SITE_CONFIG.legalName}</p>
-              <p className="text-[11px] text-white/60">
-                Sales | Service | Training • {SITE_CONFIG.taglineScript}
-              </p>
+            <div className="w-full max-w-[300px] rounded-2xl bg-white p-2.5">
+              <Image
+                src="/images/krupa-logo.png"
+                alt="Krupa Pest Management — Sales, Service, Training"
+                width={478}
+                height={158}
+                sizes="(max-width: 640px) 280px, 300px"
+                className="h-auto w-full"
+              />
             </div>
           </div>
+          <p className="text-xs font-bold text-[#f6d27a]">{SITE_CONFIG.legalName}</p>
 
           <p className="text-sm text-white/70 leading-relaxed max-w-md">
             Your trusted partner for ISO 9001:2015 certified pest control services, genuine

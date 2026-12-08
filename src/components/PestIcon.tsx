@@ -1,38 +1,6 @@
 import type { PestIconKey } from "@/data/services";
 import { Building2, Sparkles } from "lucide-react";
 
-export function KrupaLogoMark({ className = "w-11 h-11" }: { className?: string }) {
-  return (
-    <svg
-      viewBox="0 0 100 100"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className={className}
-      aria-label="Krupa Pest Management Since 2015 Logo"
-    >
-      {/* Outer Gold & Green Ring matching banner emblem */}
-      <circle cx="50" cy="50" r="46" stroke="#F5B800" strokeWidth="6" />
-      <path
-        d="M50 4 A46 46 0 0 0 14 78"
-        stroke="#0F6B33"
-        strokeWidth="6"
-        strokeLinecap="round"
-      />
-      {/* Home silhouette in gold */}
-      <path
-        d="M50 24 L27 43 H33 V61 H67 V43 H73 L50 24 Z"
-        fill="#F5B800"
-      />
-      <rect x="45" y="47" width="10" height="14" rx="1.5" fill="#FFFFFF" />
-      {/* Protective Green Hand cradling the home */}
-      <path
-        d="M22 66 C30 61 38 64 49 69 C58 73 67 71 77 65 C79 64 81 67 78 70 C68 79 53 82 39 76 C31 73 25 71 21 71 C18 71 19 67 22 66 Z"
-        fill="#0F6B33"
-      />
-    </svg>
-  );
-}
-
 export function PestIcon({
   iconKey,
   className = "w-8 h-8",

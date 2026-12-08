@@ -82,7 +82,7 @@ export function getOrganizationAndLocalBusinessSchema() {
           "Krupashield Pest Management (OPC) Private Limited",
         ],
         url: SITE_CONFIG.domain,
-        logo: absoluteUrl("/images/krupa-banner.jpg"),
+        logo: absoluteUrl("/images/krupa-logo.png"),
         image: absoluteUrl("/images/krupa-banner.jpg"),
         description:
           "ISO 9001:2015 Certified pest control services, genuine public-health pesticides sales (Imidacloprid, Fipronil, Bifenthrin, Bromadiolone, Bti, Temephos, Azadirachtin, Deltamethrin), and NIPHM-aligned pest management training since 2015.",

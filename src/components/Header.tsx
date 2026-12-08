@@ -1,14 +1,15 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ChevronDown, MapPin, Menu, Phone, Search, X } from "lucide-react";
-import { KrupaLogoMark } from "@/components/PestIcon";
 import { SITE_CONFIG } from "@/data/site";
 import { SERVICE_LOCATIONS } from "@/data/locations";
 
 const NAV_LINKS = [
   { href: "/services", label: "Services" },
+  { href: "/locations", label: "Locations" },
   { href: "/pesticides", label: "Pesticides" },
   { href: "/training", label: "Training" },
   { href: "/pricing", label: "Pricing" },
@@ -86,19 +87,19 @@ export function Header() {
             className="flex items-center gap-2.5 shrink-0"
             onClick={() => setMobileOpen(false)}
           >
-            <KrupaLogoMark className="w-10 h-10 lg:w-11 lg:h-11" />
-            <div className="flex flex-col leading-none">
-              <span className="font-extrabold text-[18px] sm:text-[22px] tracking-[0.02em] text-[#08281f] font-[Urbanist,sans-serif]">
-                KRUPA <b className="text-[#e9ae22] font-black">PEST</b>
-              </span>
-              <span className="mt-1 text-[10px] font-extrabold uppercase tracking-[0.14em] text-[#1b6a50] hidden sm:block">
-                Sales • Service • Training
-              </span>
-            </div>
+            <Image
+              src="/images/krupa-logo.png"
+              alt="Krupa Pest Management — Sales, Service, Training"
+              width={478}
+              height={158}
+              priority
+              sizes="(max-width: 639px) 116px, (max-width: 1279px) 154px, 184px"
+              className="h-auto w-[116px] sm:w-[154px] lg:w-[184px]"
+            />
           </Link>
 
           {/* Reference-Style Location Picker Pill */}
-          <div className="relative" ref={locRef}>
+          <div className="relative hidden sm:block" ref={locRef}>
             <button
               type="button"
               onClick={() => setLocOpen((prev) => !prev)}
@@ -211,7 +212,7 @@ export function Header() {
             </span>
           </a>
 
-          <Link href="/#quote-form" className="hidden sm:inline-flex btn-pill btn-pill-dark text-sm">
+          <Link href="/#quote-form" className="header-quote-cta btn-pill btn-pill-dark text-sm">
             Get Quote
           </Link>
 
