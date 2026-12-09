@@ -105,13 +105,7 @@ export default async function ServiceDetailPage({
               />
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
-              <div className="rounded-xl bg-white border border-emerald-100 p-3.5">
-                <p className="text-[11px] font-bold uppercase text-slate-500">Indicative Price</p>
-                <p className="text-base font-extrabold text-[#094b23] mt-0.5">
-                  {service.startingPrice}
-                </p>
-              </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
               <div className="rounded-xl bg-white border border-emerald-100 p-3.5">
                 <p className="text-[11px] font-bold uppercase text-slate-500">Warranty</p>
                 <p className="text-sm font-extrabold text-slate-900 mt-0.5">{service.warranty}</p>

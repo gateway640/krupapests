@@ -49,7 +49,7 @@ export default function ServicesPage() {
             <p className="text-emerald-100 mt-3 text-base leading-relaxed">
               From odourless same-day kitchen cockroach gel to 10-year anti-termite structural
               barriers and FSSAI-ready commercial AMCs, every treatment starts with an upfront
-              fixed quote.
+              written treatment plan.
             </p>
           </div>
         </div>
@@ -96,11 +96,8 @@ export default function ServicesPage() {
                 <div className="px-6 pb-6 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
                   <div>
                     <p className="text-xs text-slate-500">
-                      Starting Price •{" "}
+                      Warranty •{" "}
                       <span className="text-[#0b4a26] font-semibold">{service.warranty}</span>
-                    </p>
-                    <p className="text-base font-extrabold text-[#062815]">
-                      {service.startingPrice}
                     </p>
                   </div>
 

@@ -23,7 +23,6 @@ export interface PestService {
   heroHeadline: string;
   shortDesc: string;
   fullOverview: string;
-  startingPrice: string;
   warranty: string;
   treatmentDuration: string;
   safetyNote: string;
@@ -60,7 +59,6 @@ export const PEST_SERVICES: PestService[] = [
       "Scientific drill-fill-seal post-construction and IS 6313-compliant pre-construction soil barrier treatments with non-repellent termiticides.",
     fullOverview:
       "Subterranean termites silently hollow out wooden doors, wardrobes, modular kitchens, and structural beams long before mud tubes appear. Krupa Pest Management deploys non-repellent termiticide barriers using Imidacloprid 30.5% SC and Fipronil formulations so foraging termites carry the active ingredient back to eliminate the entire underground colony—not merely scatter it.",
-    startingPrice: "Indicative price from ₹1,499",
     warranty: "Any warranty and exclusions are stated in the written quote",
     treatmentDuration: "2 to 5 Hours",
     safetyNote: "Use and re-entry depend on the exact product label, application, ventilation, and site conditions. Follow the technician's written precautions.",
@@ -89,7 +87,7 @@ export const PEST_SERVICES: PestService[] = [
           "Technicians trace termite entry points along plinths, wooden frames, damp walls, and electrical conduits.",
       },
       {
-        title: "Fixed Upfront Quote",
+        title: "Written Enquiry Assessment",
         detail:
           "Sq.ft measurement and exact treatment plan confirmed in writing before drilling begins.",
       },
@@ -142,7 +140,6 @@ export const PEST_SERVICES: PestService[] = [
       "Multi-tier rat, mouse, and bandicoot management combining locked tamper-proof bait stations, non-toxic glue boards, and structural exclusion.",
     fullOverview:
       "Rodents contaminate food, chew through electrical wiring causing fire hazards, and spread leptospirosis and salmonella. Our rodent control program goes beyond single traps—we map runway trails, seal structural gaps, install tamper-resistant Bromadiolone bait stations outdoors, and use safe mechanical/sticky capture indoors so rats do not die inside false ceilings.",
-    startingPrice: "Indicative price from ₹999",
     warranty: "Any follow-up plan or warranty is stated in the written quote",
     treatmentDuration: "1 to 2 Hours",
     safetyNote: "Locked tamper-proof stations keep baits inaccessible to children and pets.",
@@ -221,7 +218,6 @@ export const PEST_SERVICES: PestService[] = [
       "Zero-smell micro-dot gel baiting plus targeted drain & crevice barrier that eliminates German and American cockroaches at the nest.",
     fullOverview:
       "Ordinary aerosol sprays only kill visible roaches while driving German cockroaches deeper into hinges, refrigerator compressors, and microwave circuits. Krupa Pest Management applies precision micro-drops of professional Fipronil/Imidacloprid gel inside cabinet hinges and cracks, paired with odourless residual treatment along drains and utility shafts for complete domino-effect colony knockdown.",
-    startingPrice: "Indicative price from ₹799",
     warranty: "Any follow-up plan or warranty is stated in the written quote",
     treatmentDuration: "45 to 90 Minutes",
     safetyNote: "100% odourless gel — no need to empty utensils or leave your home.",
@@ -301,7 +297,6 @@ export const PEST_SERVICES: PestService[] = [
       "Deep crevice residual misting and thermal/steam-assisted treatment engineered to eliminate adult bed bugs and hidden eggs.",
     fullOverview:
       "Bed bugs hide inside mattress seams, cot joints, electrical switchboards, curtain pleats, and sofa upholstery—and their eggs are resistant to single-visit sprays. Krupa Pest Management uses a mandatory two-stage protocol spaced 12–15 days apart so both active adults and newly hatched nymphs are completely eradicated.",
-    startingPrice: "Indicative price from ₹1,299",
     warranty: "Any follow-up plan or warranty is stated in the written quote",
     treatmentDuration: "90 Minutes per Visit (2 Visits)",
     safetyNote: "Requires 3–4 hours airing out after treatment; mattresses dry safely.",
@@ -381,7 +376,6 @@ export const PEST_SERVICES: PestService[] = [
       "Integrated fly baiting, UV glue-board light traps, residual resting-surface treatment, and organic waste larviciding.",
     fullOverview:
       "House flies transmit over 60 pathogens including typhoid, cholera, and dysentery by moving directly between waste bins and exposed food. Our fly management program targets both adult resting zones and maggot breeding sites using targeted baits, food-safe UV traps, and residual barriers.",
-    startingPrice: "Indicative price from ₹999",
     warranty: "Any follow-up plan or warranty is stated in the written quote",
     treatmentDuration: "60 Minutes",
     safetyNote: "Food-zone safe UV traps and perimeter baits prevent airborne food contamination.",
@@ -452,7 +446,6 @@ export const PEST_SERVICES: PestService[] = [
       "3-step mosquito defense combining safe indoor Cold ULV misting, outdoor thermal fogging, and eco-friendly drain larvicides.",
     fullOverview:
       "Fogging alone only knocks down flying adult mosquitoes for a few hours while thousands of larvae hatch from stagnant sumps, planter trays, and open drains. Krupa Pest Management attacks the complete mosquito lifecycle: Bti/Temephos larviciding in water sources, indoor wall resting-zone sprays, and ULV/thermal fogging for gardens and gated communities.",
-    startingPrice: "Indicative price from ₹999",
     warranty: "Any follow-up plan or warranty is stated in the written quote",
     treatmentDuration: "45 to 90 Minutes",
     safetyNote: "Cold ULV indoor mist leaves zero oily residue; diesel-free water-based fogging available.",
@@ -524,7 +517,6 @@ export const PEST_SERVICES: PestService[] = [
       "Scheduled monthly, bi-monthly, and quarterly IPM programs with digital service logs, MSDS sheets, and audit compliance for businesses.",
     fullOverview:
       "Commercial facilities cannot afford pest sightings, regulatory penalties, or failed hygiene audits. Krupashield Pest Management (OPC) Private Limited delivers customized Integrated Pest Management (IPM) AMCs with dedicated account technicians, after-hours scheduling, bait-station maps, and full ISO/FSSAI/HACCP documentation.",
-    startingPrice: "Custom written quote",
     warranty: "Visit schedule, response terms, and exclusions are stated in the AMC",
     treatmentDuration: "Scheduled Off-Peak Hours",
     safetyNote: "Full MSDS & CIB&RC chemical compliance documentation supplied for every site.",
@@ -594,7 +586,6 @@ export const PEST_SERVICES: PestService[] = [
       "Complete protection against ants, silverfish, spiders, ticks, carpet beetles, and surface microbes—ideal for move-ins and seasonal upkeep.",
     fullOverview:
       "Moving into a newly painted flat or refreshing your family home? Our 360-degree General Pest & Sanitization package clears crawling pests (ants, silverfish, spiders, centipedes) while optionally disinfecting high-touch surfaces with hospital-grade quaternary ammonium ULV mist.",
-    startingPrice: "Indicative price from ₹899",
     warranty: "Any follow-up plan or warranty is stated in the written quote",
     treatmentDuration: "60 Minutes",
     safetyNote: "No treatment is universally risk-free. Follow the exact product label, required precautions, ventilation, and re-entry instructions provided for the site.",

@@ -19,7 +19,13 @@ const SERVICE_OPTIONS = [
   "Pesticide supply enquiry",
 ];
 
-export function HomeInquiryForm() {
+export function HomeInquiryForm({
+  defaultCity = "",
+  selectedProblemProp,
+}: {
+  defaultCity?: string;
+  selectedProblemProp?: string;
+}) {
   const [service, setService] = useState("");
 
   useEffect(() => {
@@ -41,6 +47,22 @@ export function HomeInquiryForm() {
     window.addEventListener("krupa:select-problem", handleServiceSelection);
     return () => window.removeEventListener("krupa:select-problem", handleServiceSelection);
   }, []);
+
+  useEffect(() => {
+    if (!selectedProblemProp) return;
+    const keyword = selectedProblemProp.toLowerCase();
+    const aliases: Record<string, string> = {
+      "bed bugs": "Bed bug treatment",
+      "commercial amc": "Commercial pest control / AMC",
+      "fssai audit": "Commercial pest control / AMC",
+      "buy pesticides": "Pesticide supply enquiry",
+      "house fly": "Home pest control",
+    };
+    const matched =
+      aliases[keyword] ??
+      SERVICE_OPTIONS.find((option) => option.toLowerCase().includes(keyword));
+    if (matched) setService(matched);
+  }, [selectedProblemProp]);
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -67,7 +89,7 @@ export function HomeInquiryForm() {
       className="rounded-3xl border border-[#dbe5df] bg-white p-5 shadow-[0_24px_50px_-24px_rgba(6,31,24,0.5)] sm:p-6"
     >
       <h2 className="text-xl font-extrabold text-[#08281f] sm:text-2xl">
-        Get a quote — home or business
+        Send an enquiry — home or business
       </h2>
       <p className="mt-1.5 text-sm text-[#56675f]">
         Share a few details and send your request to our team.
@@ -124,6 +146,7 @@ export function HomeInquiryForm() {
           <input
             className={FIELD_CLASS}
             name="locality"
+            defaultValue={defaultCity}
             placeholder="e.g. Kukatpally, Madhapur"
             autoComplete="address-level2"
             required

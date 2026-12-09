@@ -322,9 +322,6 @@ export default function HomePage() {
                     </p>
 
                     <div className="mt-auto pt-5 flex items-center justify-between gap-3">
-                      <span className="text-sm font-extrabold text-[#0b3b2d]">
-                        {service.startingPrice}
-                      </span>
                       <Link
                         href={`/services/${service.slug}`}
                         className="group inline-flex items-center gap-1.5 text-sm font-bold text-[#1b6a50]"
@@ -389,8 +386,8 @@ export default function HomePage() {
               {
                 num: "02",
                 icon: ClipboardCheck,
-                title: "Inspection & fixed upfront quote",
-                desc: "We inspect harbourages and confirm the exact price and chemical safety plan before starting.",
+                title: "Inspection & written scope",
+                desc: "We inspect the site and confirm the treatment scope and charges before starting.",
               },
               {
                 num: "03",

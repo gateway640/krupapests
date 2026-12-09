@@ -549,7 +549,7 @@ const CORE_LOCATIONS: ServiceLocation[] = [
     ],
     highlights: [
       "High-penetration soil termiticide barriers built for Rayalaseema geology",
-      "Upfront fixed pricing before work begins",
+      "Written scope and charges confirmed before work begins",
     ],
     pesticideDemandHighlights: [
       "Lambda-Cyhalothrin 4.9% CS micro-encapsulated exterior barriers lasting through intense Rayalaseema heat",

@@ -147,7 +147,7 @@ export default async function GuideDetailPage({
               </p>
             </div>
             <Link
-              href="/#quote-form"
+              href="/#home-inquiry-form"
               className="rounded-xl bg-[#f5b800] hover:bg-[#d99f00] px-5 py-3 text-sm font-extrabold text-slate-950 shrink-0"
             >
               Get Free Quote
